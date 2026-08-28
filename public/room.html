@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salon audio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="room-page">
+    <header class="room-header">
+      <h1 id="room-title" class="room-title">Salon : ...</h1>
+      <span id="mic-status" class="mic-status">🎤 Microphone ON</span>
+    </header>
+
+    <section class="room-content">
+      <aside class="users-panel">
+        <h2>Utilisateurs connectés</h2>
+        <ul id="users-list" class="users-list"></ul>
+      </aside>
+
+      <section class="events-panel">
+        <h2>Activité du salon</h2>
+        <ul id="events-list" class="events-list"></ul>
+      </section>
+    </section>
+
+    <p id="room-error" class="error-box hidden"></p>
+
+    <footer class="room-controls">
+      <button id="toggle-mic-btn" class="btn btn-secondary">
+        🔇 Couper le microphone
+      </button>
+      <button id="leave-btn" class="btn btn-danger">Quitter le salon</button>
+    </footer>
+
+    <!-- Conteneur invisible pour les éléments <audio> distants -->
+    <div id="remote-audios" hidden></div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discussion Audio de Groupe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page-center">
+    <div class="card">
+      <h1 class="title">🎙️ Discussion Audio de Groupe</h1>
+      <p class="subtitle">Rejoignez un salon et parlez en temps réel</p>
+
+      <form id="join-form" class="form">
+        <label for="username">Votre nom</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          maxlength="30"
+          placeholder="Ex : Ahmed"
+          autocomplete="off"
+          required
+        />
+
+        <label for="roomName">Nom du salon</label>
+        <input
+          type="text"
+          id="roomName"
+          name="roomName"
+          maxlength="50"
+          placeholder="Ex : Groupe Général"
+          autocomplete="off"
+          required
+        />
+
+        <button type="submit" class="btn btn-primary">Rejoindre le salon</button>
+      </form>
+
+      <p id="error-box" class="error-box hidden"></p>
+    </div>
+  </main>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
